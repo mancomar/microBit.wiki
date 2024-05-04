@@ -4,7 +4,7 @@ In this article, we are going to program our Micro:bit to measure light using Py
 ![A04_2|200](https://github.com/mancomar/microBit/assets/93005727/5498a7e4-e637-44e3-8413-dde7a5c60bf0)  
 
 
-
+This is an example of Micro:bit and ldr wiring
 
 
 
