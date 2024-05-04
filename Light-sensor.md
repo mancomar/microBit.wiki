@@ -3,4 +3,6 @@ In this article, we are going to program our Micro:bit to measure light using Py
 ![A04_2](https://github.com/mancomar/microBit/assets/93005727/5498a7e4-e637-44e3-8413-dde7a5c60bf0)
 
 
-![microbit-breakout (1)_bb](https://github.com/mancomar/microBit/assets/93005727/168ae1df-c678-443c-8c4e-b39a3edac5b1)
+
+
+![microbit-breakout (1)_bb](https://github.com/mancomar/microBit/assets/93005727/168ae1df-c678-443c-8c4e-b3``9a3edac5b1)
