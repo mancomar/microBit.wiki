@@ -10,4 +10,22 @@ This is an example of Micro:bit and ldr wiring
 
 
 ![LDR wiring Micro:bit|300](https://github.com/mancomar/microBit/assets/93005727/55406555-079e-470c-a463-8c92db5102dc)
+```
+# Imports go at the top
+from microbit import *
+
+
+# Code in a 'while True:' loop repeats forever
+while True:
+    if button_a.is_pressed():
+        display.scroll(display.read_light_level())
+    else:
+        display.clear()
+    if button_b.is_pressed():
+        display.scroll(pin2.read_analog())
+    else:
+        display.clear()
+
+
+``
 
