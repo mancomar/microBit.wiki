@@ -27,5 +27,6 @@ while True:
         display.clear()
 
 
-``
+```
+You can try the code
 
