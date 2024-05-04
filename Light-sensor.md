@@ -6,8 +6,6 @@ In this article, we are going to program our Micro:bit to measure light using Py
 
 This is an example of Micro:bit and ldr wiring
 
-![microbit-breakout (1)_bb](https://github.com/mancomar/microBit/assets/93005727/5909d0e7-3d4e-4df1-b927-9ea3aa9ca5e7)
-
 
 
 <img src="https://github.com/mancomar/microBit/assets/93005727/5909d0e7-3d4e-4df1-b927-9ea3aa9ca5e7" alt="Micro:bit LDR" style="height:50px; width:100px;"/>  
