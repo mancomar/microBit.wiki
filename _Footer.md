@@ -1,0 +1,1 @@
+In this wiki I going to write Micro:bit practices, at the end of each theme you have questions.
