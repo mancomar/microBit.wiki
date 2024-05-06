@@ -1,4 +1,6 @@
-In this article, we are going to program our Micro:bit to measure light using Python. First, we will work with the Micro:bit's light sensor. This sensor uses the matrix of LEDs, which can generate a voltage based on the light exposure. The Micro:bit features 25 LEDs to read this information. However, this sensor can only read direct light. If you want to take an analog reading using an analog pin, you can use pins 0, 1, and 2. Below, you can see the Micro:bit pinout.  
+Before beginning with light measurements, it is important to understand how the analog pins on the micro:bit function. Each of the copper contacts on the micro:bit is a pin, each serving a different purpose. To read an analog measurement such as temperature or light, you must use the analog pins configured for input. In the micro:bit, pins 0, 1, and 2 serve this purpose. The micro:bit can read up to 1024 values.
+
+Refer to the provided image for the pinout of micro:bit versions V1 and V2
 
 
 ![A04_2](https://github.com/mancomar/microBit/assets/93005727/5498a7e4-e637-44e3-8413-dde7a5c60bf0)  
@@ -29,4 +31,11 @@ while True:
 
 ```
 You can try the code
+# Questions
+1. Create a Program: Write a program that plays a song if the light sensor value exceeds 200. If the value is less than or equal to 200, light up all the LEDs on the micro:bit board. 
+
+2. Flow Diagram: Design a flow diagram to represent the program's logic. This will help you visualize the sequence of actions your program will take based on the light sensor's input. 
+
+3. Modify the Circuit: Recreate the circuit from the first task, but this time use an external LED on a breadboard instead of the micro:bit board's built-in LEDs 
+
 
