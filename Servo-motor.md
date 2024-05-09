@@ -1,5 +1,7 @@
-We are going to analize how we could make the servo motor works with  Micro:bit:
+We are going to analize how we could make the servo motor works with  Micro:bit.
+Servo works with a analog output signal, the pins on the board whith these features are PWM  0-2 and 12-16.
 We use pin0.write_analog(1023*2.5/20) for zero degrees and for pin0.write_analog(1023*2.5/20)#180 degrees
+
 ```
 # Imports go at the top
 from microbit import *
@@ -16,7 +18,8 @@ while True:
     display.scroll('ServoMotor!',wait=False,delay=200,monospace=False)
     sleep(10000)#Esperamos 10s
 
-In the next code the servo working depends on light.
+In the next code the servo working depends on light.  
+
 ```# Imports go at the top
 from microbit import *
 # Code in a 'while True:' loop repeats forever
