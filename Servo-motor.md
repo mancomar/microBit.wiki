@@ -15,4 +15,23 @@ while True:
     sleep(2000)
     display.scroll('ServoMotor!',wait=False,delay=200,monospace=False)
     sleep(10000)#Esperamos 10s
+
+In the next code the servo working depends on light.
+```# Imports go at the top
+from microbit import *
+# Code in a 'while True:' loop repeats forever
+pin0.set_analog_period(20)
+display.show(Image.GHOST)
+sleep(2000)
+luz=0
+display.clear()
+while True:
+    luz=pin2.read_analog()
+    display.scroll(luz,delay=100,wait=False)
+    if (luz>200):
+        pin0.write_analog(1023*0.5/20)#cero grados
+    else:
+        pin0.write_analog(1023*2.5/20)#180 grados
+    sleep(1700)
+```
 ```
