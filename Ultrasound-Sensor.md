@@ -1,8 +1,9 @@
-This sensor has four connections, 5v, gnd, trigger and echo. 
 
-Trigger uses digital pins that it could be 0,1,2,8,9,12,13,14. 
+This sensor has four connections: 5V, GND, Trigger, and Echo.
 
-This is an example code: 
+The Trigger pin can be connected to any of the following digital pins: 0, 1, 2, 8, 9, 12, 13, 14.
+
+Here is an example code:
 
 ```
 # Imports go at the top
