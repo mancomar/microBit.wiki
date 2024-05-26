@@ -1,7 +1,8 @@
 This sensor has four connections, 5v, gnd, trigger and echo.
 Trigger uses digital pins that it could be 0,1,2,8,9,12,13,14.
 This is an example code:
-`# Imports go at the top
+``
+# Imports go at the top
 from microbit import *
 import utime
 from machine import time_pulse_us
@@ -27,4 +28,5 @@ def distancia():
     time_echo=micros/1000000
     dist_cm=(time_echo/2)*34300
     #display.scroll(str(int(dist_cm)))
-    return dist_cm`
+    return dist_cm
+`
