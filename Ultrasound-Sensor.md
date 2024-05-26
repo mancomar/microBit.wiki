@@ -2,7 +2,6 @@ This sensor has four connections, 5v, gnd, trigger and echo.
 Trigger uses digital pins that it could be 0,1,2,8,9,12,13,14.
 This is an example code:
 ``
-``
 # Imports go at the top
 from microbit import *
 import utime
