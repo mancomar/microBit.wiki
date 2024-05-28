@@ -2,6 +2,7 @@
 This sensor has four connections: 5V, GND, Trigger, and Echo.
 
 The Trigger pin can be connected to any of the following digital pins: 0, 1, 2, 8, 9, 12, 13, 14.
+Trigger is an output digital pin and echo is an inut input pin.
 
 Here is an example code:
 
