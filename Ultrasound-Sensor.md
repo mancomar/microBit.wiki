@@ -14,17 +14,13 @@ from microbit import *
 import utime
 from machine import time_pulse_us
 #definimos los pines
-trig=pin12
+trig=pin14
 echo=pin5
-# pin12.write_digital(0) se podrían usar directAMENTE, PERO NO ES EL CASO
-
-   
-# Code in a 'while True:' loop repeats forever
-def distancia():
+trig.write_digital(0)
+echo.read_digital() 
+def medir():
     #Funciona también sin las pausa de 2 y 10 microsegundos
     #disparamos el trigger y apagamos
-    trig.write_digital(0)
-    echo.read_digital() 
     utime.sleep_us(2)
     trig.write_digital(1)
     utime.sleep_us(10)
@@ -34,6 +30,12 @@ def distancia():
     #Hacemos los cálculos
     time_echo=micros/1000000
     dist_cm=(time_echo/2)*34300
-    #display.scroll(str(int(dist_cm)))
-    return dist_cm
+    display.scroll(str(int(dist_cm)))
+    #devuelve el valor que transforma en entero y luego en string
+    return str(int(dist_cm))
+#El loop de repetición
+while True:
+    dist= medir()
+    print(dist)
+    sleep(200)
 `
