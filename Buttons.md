@@ -21,7 +21,7 @@ while True:
 ```
 ![MICRO_1 drawio](https://github.com/mancomar/microBit/assets/93005727/eeb12b4a-6948-4769-860f-7ed2475177c2)
 
-When you want programm a button attached to one pin of the Micro:bit, the code could be:
+When you want to program a button connected to the pin of the Micro:bit, the code could be:
 
 ```from microbit import *
 #En este programa vamos a realizar una lectura digital 
