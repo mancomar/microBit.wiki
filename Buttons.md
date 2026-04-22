@@ -31,10 +31,27 @@ while True:
     else:
         display.show(Image.ARROW_S)
 ```
+You can control the board with a button and make it count, display an arrow, or play a melody. Here is some code to test this functionality.
 
+```
+# Escribe tu código aquí :-)
+from microbit import *
+# Code in a 'while True:' loop repeats forever
+count=0
+while True:
+    if ( pin16.read_digital() == 0 ):
+        count+=1
+        sleep(200)
+        display.show(Image.ARROW_N)
+        sleep(400)
+        display.show(count)
+        sleep(400)
+    else:
+        display.show(Image.ARROW_S)
+```
 
 ### QUESTIONS
 
 1. Create a flowchart to represent the program's logic.
-2. Modify the program to work with the buttons on the board. If you press button A, it should display a happy face; if you press button B, it should display a sad face.
-3. Research the use of sound features in the Micro:bit.
+2. Modify the program to work with the buttons on the board. If you press button A, it should display a happy face; if you press button B, it should display a sad face. After that, test the program with an external button..
+3.Research the sound features of the Micro:bit and create a program that plays a sound when a button is pressed. When the button is released, the program should increase a counter and display the updated value on the screen.
