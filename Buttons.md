@@ -59,5 +59,5 @@ while True:
 ### QUESTIONS
 
 1. Create a flowchart to represent the program's logic.
-2. Modify the program to work with the buttons on the board. If you press button A, it should display a happy face; if you press button B, it should display a sad face. After that, test the program with an external button..
+2. Modify the program to work with the buttons on the board. If you press button A, it should display a happy face; if you press button B, it should display a sad face. After that, test the program with an external button.  
 3.Research the sound features of the Micro:bit and create a program that plays a sound when a button is pressed. When the button is released, the program should increase a counter and display the updated value on the screen.
