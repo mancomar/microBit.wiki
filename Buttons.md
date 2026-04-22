@@ -32,7 +32,7 @@ When you want to program a button connected to the pin of the Micro:bit, the cod
 ```from microbit import *
 #En este programa vamos a realizar una lectura digital 
 while True:
-    if ( pin4.read_digital() == 1 ) :
+    if ( pin5.read_digital() == 1 ) :
        display.show(Image.ARROW_N)
     else:
         display.show(Image.ARROW_S)
