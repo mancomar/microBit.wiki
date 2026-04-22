@@ -1,5 +1,7 @@
-Programming buttons is very easy in Mibrobit, the board has two buttons and the v2 has a touch sensor on the front. 
-If you want to use external buttoms, The Micro:bit has pins 1, 2, 5, 8, 9, and 11–16 that can be used as digital inputs.
+Programming buttons is very easy in Mibrobit, the board has two buttons and the v2 has a touch sensor on the front.  
+ 
+If you want to use external buttoms, The Micro:bit has pins 1, 2, 5, 8, 9, and 11–16 that can be used as digital inputs.  
+
 
 
 ![micro_bit](https://github.com/mancomar/microBit/assets/93005727/ca5bf666-e7b8-45dc-a22d-1a4e971b8c47)
