@@ -1,4 +1,7 @@
 Programming buttons is very easy in Mibrobit, the board has two buttons and the v2 has a touch sensor on the front.  
+The board has digital pins. A digital signal is based on two values: 1 and 0. These are the only values allowed on digital pins, and in the Micro:bit they correspond to voltages of 0 volts and 3 volts.  
+ A digital signal could be an input or output signal, a input signal can read the state of a sensor, and an output siganl can switch on a LED.  
+A digital signal can be either an input or an output. An input signal reads the state of a sensor, while an output signal can switch on an LED.
  
 If you want to use external buttoms, The Micro:bit has pins 1, 2, 5, 8, 9, and 11–16 that can be used as digital inputs.  
 
