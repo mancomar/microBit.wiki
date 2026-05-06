@@ -36,7 +36,9 @@ You can try the code
 
 2. Flow Diagram: Design a flow diagram to represent the program's logic. This will help you visualize the sequence of actions your program will take based on the light sensor's input. 
 
-3. Modify the Circuit: Recreate the circuit from the first task, but this time use an external LED on a breadboard instead of the micro:bit board's built-in LEDs.  
+3. Modify the Circuit: Recreate the circuit from the first task, but this time use an external LED on a breadboard instead of the micro:bit board's built-in LEDs.
+
+4. Create a program that switches on all the LEDs in the micro:bit matrix when the light level is low.”
 
 
 
