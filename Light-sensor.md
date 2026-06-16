@@ -32,7 +32,7 @@ while True:
 ```
 You can try the code
 # Questions
-1. Create a Program: Write a program that plays a song if the light sensor value exceeds 200. If the value is less than or equal to 200, light up all the LEDs on the micro:bit board. 
+1. Create a Program: Write a program that plays a song if the light sensor value exceeds 200. If the value is less than or equal to 200, light up all the LEDs on the micro:bit board. For this question use the sensor light on the display.
 
 2. Flow Diagram: Design a flow diagram to represent the program's logic. This will help you visualize the sequence of actions your program will take based on the light sensor's input. 
 
